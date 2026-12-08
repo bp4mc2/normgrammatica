@@ -12,6 +12,12 @@ PREFIX annotatie: <http://bp4mc2.org/legalgrammar/examples/annotations/>
 #
 # Norm uit Artikel 36 lid 1 Pw
 #
+annotatie:Artikel36lid1Pw a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=1&z=2026-07-01&g=2026-07-01>;
+  ];
+  oa:body "In de eerste conditie zit het secundair subject 'verstopt': de persoon aan wie wordt verleend. De tweede conditie betreft de manier waarop moet worden verleend."
+.
 annotatie:Artikel36lid1Pw.Condition1 a oa:Annotation;
   oa:target [
     oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=1&z=2026-07-01&g=2026-07-01>;
@@ -46,6 +52,85 @@ annotatie:Artikel36lid1Pw.Object a oa:Annotation;
     oa:selector [oa:start 310; oa:end 340]
   ];
   oa:body lg:Object
+.
+
+#
+# Norm uit Artikel 36 lid 2 Pw
+#
+annotatie:Artikel36lid2Pw a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=2&z=2026-07-01&g=2026-07-01>;
+  ];
+  oa:body "Dit betreft geen normbepaling, maar een extensie van het begrip 'omstandigheden van de persoon'. Deze extensie is geen definitie (het bepaald immers niet wat de omstandigheden van een persoon zijn), maar wel wat er (ook) onder moet worden verstaan."
+.
+annotatie:Artikel36lid2Pw.Term a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=2&z=2026-07-01&g=2026-07-01>;
+    oa:selector [oa:start 5; oa:end 48]
+  ];
+  oa:body lg:Term
+.
+annotatie:Artikel36lid2Pw.Operator a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=2&z=2026-07-01&g=2026-07-01>;
+    oa:selector [oa:start 51; oa:end 80]
+  ];
+  oa:body lg:NormExpression #Eigenlijk: Operator
+.
+annotatie:Artikel36lid2Pw.Extensie a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=2&z=2026-07-01&g=2026-07-01>;
+    oa:selector [oa:start 83; oa:end 129], [oa:start 130; oa:end 212]
+  ];
+  oa:body lg:Condition #Eigenlijk: Extension
+.
+
+#
+# Norm uit Artikel 36 lid 3 Pw
+#
+annotatie:Artikel36lid3Pw a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=3&z=2026-07-01&g=2026-07-01>;
+  ];
+  oa:body "Dit is een verplichting, die (op het semantisch echelon) gekoppeld kan worden aan de bevoegdheid."
+.
+annotatie:Artikel36lid3Pw.Condition a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=3&z=2026-07-01&g=2026-07-01>;
+    oa:selector [oa:start 1; oa:end 165]
+  ];
+  oa:body lg:Condition
+.
+annotatie:Artikel36lid3Pw.NormExpression a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=3&z=2026-07-01&g=2026-07-01>;
+    oa:selector [oa:start 168; oa:end 172], [oa:start 186; oa:end 194]
+  ];
+  oa:body lg:NormExpression
+.
+annotatie:Artikel36lid3Pw.Object a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=3&z=2026-07-01&g=2026-07-01>;
+    oa:selector [oa:start 174; oa:end 184]
+  ];
+  oa:body lg:Object
+.
+
+#
+# Norm uit Artikel 36 lid 4 Pw
+#
+annotatie:Artikel36lid4Pw a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=4&z=2026-07-01&g=2026-07-01>;
+  ];
+  oa:body "Deze bepaling, een lid van het artikel, regelt hoe het artikel ingezet moet worden. Is het daarmee (in zijn geheel) een conditie? Of is hier iets meer aan de hand?"
+.
+annotatie:Artikel36lid4Pw.Condition a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0015703&hoofdstuk=4&paragraaf=4.1&artikel=36&lid=4&z=2026-07-01&g=2026-07-01>;
+    oa:selector [oa:start 1; oa:end 50]
+  ];
+  oa:body lg:Condition
 .
 
 #
