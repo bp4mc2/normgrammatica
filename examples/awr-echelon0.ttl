@@ -30,7 +30,7 @@ annotatie:Artikel2_8Awb.PrimarySubject a oa:Annotation;
 annotatie:Artikel2_8Awb.NormExpression a oa:Annotation;
   oa:target [
     oa:source <jci1.3:c:BWBR0005537&hoofdstuk=2&afdeling=2.3&paragraaf=2.3.2&artikel=2:8&z=2026-11-10&g=2026-11-10>;
-    oa:selector [oa:start 20; oa:end 22], [oa:start 91; oa:end 112]
+    oa:selector [oa:start 20; oa:end 22], [oa:start 104; oa:end 112]
   ];
   oa:body lg:NormExpression;
 .
@@ -46,7 +46,7 @@ annotatie:Artikel2_8Awb.Object a oa:Annotation;
 annotatie:Artikel2_8Awb.Condition a oa:Annotation;
   oa:target [
     oa:source <jci1.3:c:BWBR0005537&hoofdstuk=2&afdeling=2.3&paragraaf=2.3.2&artikel=2:8&z=2026-11-10&g=2026-11-10>;
-    oa:selector [oa:start 83; oa:end 89], [oa:start 114; oa:end 223]
+    oa:selector [oa:start 83; oa:end 102], [oa:start 114; oa:end 223]
   ];
   oa:body lg:Condition;
 .
