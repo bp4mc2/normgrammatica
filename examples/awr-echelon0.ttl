@@ -1,0 +1,97 @@
+PREFIX cnt:  <http://www.w3.org/2011/content#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX eli:  <http://data.europa.eu/eli/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+PREFIX lg: <http://bp4mc2.org/legalgrammar/>
+
+PREFIX annotatie: <http://bp4mc2.org/legalgrammar/examples/annotations/>
+
+#
+# Norm uit Artikel 2:8 Awb
+#
+annotatie:Artikel2_8Awb a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0005537&hoofdstuk=2&afdeling=2.3&paragraaf=2.3.2&artikel=2:8&z=2026-11-10&g=2026-11-10>;
+  ];
+  oa:body "Een duidelijke beperking van de bevoegdheid tot elektronische verzending. Moet 'dat tot...' nu onderdeel zijn van het object, of is dit een conditie (op dat object)?";
+.
+
+annotatie:Artikel2_8Awb.PrimarySubject a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0005537&hoofdstuk=2&afdeling=2.3&paragraaf=2.3.2&artikel=2:8&z=2026-11-10&g=2026-11-10>;
+    oa:selector [oa:start 1; oa:end 18]
+  ];
+  oa:body lg:PrimarySubject;
+.
+
+annotatie:Artikel2_8Awb.NormExpression a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0005537&hoofdstuk=2&afdeling=2.3&paragraaf=2.3.2&artikel=2:8&z=2026-11-10&g=2026-11-10>;
+    oa:selector [oa:start 20; oa:end 22], [oa:start 91; oa:end 112]
+  ];
+  oa:body lg:NormExpression;
+.
+
+annotatie:Artikel2_8Awb.Object a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0005537&hoofdstuk=2&afdeling=2.3&paragraaf=2.3.2&artikel=2:8&z=2026-11-10&g=2026-11-10>;
+    oa:selector [oa:start 24; oa:end 80]
+  ];
+  oa:body lg:Object;
+.
+
+annotatie:Artikel2_8Awb.Condition a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0005537&hoofdstuk=2&afdeling=2.3&paragraaf=2.3.2&artikel=2:8&z=2026-11-10&g=2026-11-10>;
+    oa:selector [oa:start 83; oa:end 89], [oa:start 114; oa:end 223]
+  ];
+  oa:body lg:Condition;
+.
+
+#
+# Norm uit Artikel 3a lid 1 Awr
+#
+annotatie:Artikel3alid1Awr a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0002320&hoofdstuk=I&artikel=3a&lid=1&z=2026-10-01&g=2026-10-01>;
+  ];
+  oa:body "Oorspronkelijk was de afwijking van Artikel 2:8 Awb dat er geen keuze was - er was in beginsel altijd sprake van elektronische verzending. Nu krijgt de belastingplichtige een keuze. In de Awb is geen sprake van een keuze, maar een conditie";
+.
+annotatie:Artikel3alid1Awr.Condition a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0002320&hoofdstuk=I&artikel=3a&lid=1&z=2026-10-01&g=2026-10-01>;
+    oa:selector [oa:start 1; oa:end 62]
+  ];
+  oa:body lg:Condition;
+.
+annotatie:Artikel3alid1Awr.NormExpression a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0002320&hoofdstuk=I&artikel=3a&lid=1&z=2026-10-01&g=2026-10-01>;
+    oa:selector [oa:start 64; oa:end 68]
+  ];
+  oa:body lg:NormExpression;
+.
+annotatie:Artikel3alid1Awr.PrimarySubject a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0002320&hoofdstuk=I&artikel=3a&lid=1&z=2026-10-01&g=2026-10-01>;
+    oa:selector [oa:start 70; oa:end 148]
+  ];
+  oa:body lg:PrimarySubject;
+.
+annotatie:Artikel3alid1Awr.Condition a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0002320&hoofdstuk=I&artikel=3a&lid=1&z=2026-10-01&g=2026-10-01>;
+    oa:selector [oa:start 150; oa:end 238]
+  ];
+  oa:body lg:Condition;
+.
+annotatie:Artikel3alid1Awr.Object a oa:Annotation;
+  oa:target [
+    oa:source <jci1.3:c:BWBR0002320&hoofdstuk=I&artikel=3a&lid=1&z=2026-10-01&g=2026-10-01>;
+    oa:selector [oa:start 240; oa:end 388]
+  ];
+  oa:body lg:Object;
+.

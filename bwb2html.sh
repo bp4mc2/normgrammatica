@@ -17,12 +17,14 @@ fi
 # Fetch BWB
 rm -f downloads/*.xml
 rm -f downloads/*.rdf
-curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004581/2026-09-01_0/xml/BWBR0004581_2026-09-01_0.xml -o downloads/BWBR0004581.xml
-curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/BWBR0004825_2026-07-01_0.xml -o downloads/BWBR0004825.xml
-curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0006622/2026-09-01_0/xml/BWBR0006622_2026-09-01_0.xml -o downloads/BWBR0006622.xml
+#curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002320/2026-10-01_0/xml/BWBR0002320_2026-10-01_0.xml -o downloads/BWBR0002320.xml
+#curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004581/2026-09-01_0/xml/BWBR0004581_2026-09-01_0.xml -o downloads/BWBR0004581.xml
+#curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004825/2026-07-01_0/xml/BWBR0004825_2026-07-01_0.xml -o downloads/BWBR0004825.xml
+#curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/2026-11-10_0/xml/BWBR0005537_2026-11-10_0.xml -o downloads/BWBR0005537.xml
+#curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0006622/2026-09-01_0/xml/BWBR0006622_2026-09-01_0.xml -o downloads/BWBR0006622.xml
 #curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0011823/2026-10-16_0/xml/BWBR0011823_2026-10-16_0.xml -o downloads/BWBR0011823.xml
-curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0011825/2026-09-25_0/xml/BWBR0011825_2026-09-25_0.xml -o downloads/BWBR0011825.xml
-curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0015703/2026-07-01_0/xml/BWBR0015703_2026-07-01_0.xml -o downloads/BWBR0015703.xml
+#curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0011825/2026-09-25_0/xml/BWBR0011825_2026-09-25_0.xml -o downloads/BWBR0011825.xml
+#curl https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0015703/2026-07-01_0/xml/BWBR0015703_2026-07-01_0.xml -o downloads/BWBR0015703.xml
 
 # For any downloaded file
 shopt -s nullglob
